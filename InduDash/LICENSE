@@ -1,0 +1,94 @@
+PROPRIETARY USE LICENSE — INDUDASH
+
+Copyright (c) 2026 Murilo Ferreira Stresser
+All rights reserved.
+
+1. Grant of License
+
+This license establishes the terms and conditions governing the use of the InduDash software, developed and maintained by Murilo Ferreira Stresser.
+
+InduDash is provided under a proprietary and restrictive license. The right to use, modify, adapt, distribute, or commercialize the software is exclusively reserved to the owner and to individuals or entities expressly authorized by the owner, subject to prior written authorization.
+
+No unauthorized individual or legal entity may use, copy, modify, distribute, sublicense, commercialize, or otherwise make InduDash available, in whole or in part, without the express authorization of the owner.
+
+InduDash may be configured, adapted, or modified according to the specific needs of each application, provided that such changes are made by the owner or by duly authorized collaborators, contractors, or partners.
+
+2. Restrictions on Use
+
+Without the express written authorization of the owner, the following activities are prohibited:
+
+Copying or reproducing, in whole or in part, the InduDash source code;
+Redistributing or making the software available to third parties;
+Sublicensing, selling, leasing, or transferring rights to use the software;
+Performing reverse engineering, decompilation, or disassembly of the software;
+Creating derivative works, modified versions, or products based on InduDash;
+Removing or altering copyright and intellectual property notices;
+Using InduDash for commercial or external purposes without authorization or a specific agreement.
+
+Third-party use of the software shall occur exclusively within the limits established by the owner and, where applicable, by a specific contract or authorization.
+
+3. Intellectual Property
+
+All source code, structure, architecture, documentation, interface, visual elements, operational logic, and other assets specifically developed for InduDash remain protected by applicable intellectual property rights.
+
+The granting of authorization to use the software does not imply any transfer of intellectual property rights, copyrights, or ownership of the software.
+
+An authorized user receives only the rights expressly granted by the owner and does not acquire any additional rights to InduDash.
+
+4. Contributions from Collaborators
+
+Authorized collaborators who contribute code, features, fixes, improvements, or other components intended for InduDash shall comply with the terms established by the owner.
+
+Whenever legally applicable, the economic rights relating to contributions specifically made for InduDash shall be assigned or licensed to the owner through an appropriate legal instrument, allowing their incorporation into and use within the project.
+
+Contributions incorporated into InduDash may be distributed and used in accordance with the terms of this license.
+
+5. Support, Updates, and Customizations
+
+The owner may provide technical support, fixes, improvements, and updates for InduDash at the owner's sole discretion.
+
+The provision of updates does not constitute a permanent obligation to maintain or support the software, unless a specific agreement establishes such an obligation.
+
+As InduDash is an industrial dashboard solution that may be configured according to different applications, installations, and operational requirements, certain users or clients may use versions with different data, configurations, indicators, features, and workflows.
+
+Customizations specifically developed for a particular user, client, or application do not, by themselves, grant any rights to the source code or intellectual property of InduDash.
+
+The provision of a particular update, feature, or customization to one user does not obligate the owner to make it available to other users, unless otherwise provided by contract.
+
+6. Termination
+
+This license shall automatically terminate if the user or collaborator violates any of its provisions.
+
+Upon termination, the user shall immediately cease all use, reproduction, distribution, and any other unauthorized activity related to InduDash, without prejudice to any applicable legal remedies.
+
+Termination of this license does not constitute a waiver by the owner of any copyrights or other rights legally protected or granted to the owner.
+
+7. Disclaimer of Liability
+
+InduDash is provided “AS IS”, without warranties of any kind, express or implied, to the maximum extent permitted by applicable law.
+
+No warranties are provided regarding continuous availability, freedom from errors, fitness for a particular purpose, specific performance, or compatibility with third-party environments, equipment, or systems.
+
+The owner shall not be liable for damages arising from the use, unavailability, alteration, improper configuration, or use of the software in violation of its specifications or this license, except where applicable law provides otherwise.
+
+The data presented by InduDash may depend on sensors, equipment, databases, APIs, external systems, or other information sources. The owner does not guarantee the accuracy, integrity, or availability of data originating from sources external to the software.
+
+8. Availability on GitHub
+
+The publication of the InduDash source code in public repositories, including GitHub, is intended for demonstration, evaluation, disclosure, and presentation of the project.
+
+The public availability of the source code does not constitute the granting of an open-source license or authorization to copy, redistribute, modify, sublicense, commercialize, or otherwise exploit InduDash or substantial portions of its code without the express authorization of the owner.
+
+Viewing, analyzing, or evaluating the publicly available code does not imply any transfer of copyrights or intellectual property rights.
+
+9. Applicable Law
+
+This license shall be interpreted in accordance with applicable Brazilian law, particularly the laws governing the protection of computer programs and copyrights.
+
+Among the applicable laws, special attention is given to Law No. 9,609/1998 (Software Law), without prejudice to any other applicable legal provisions.
+
+This license is intended to establish conditions for the use of InduDash and to protect the rights associated with the software. It does not replace specific contracts or legal instruments required for particular commercial relationships or service agreements.
+
+InduDash
+Copyright © 2026 Murilo Ferreira Stresser
+All rights reserved.
