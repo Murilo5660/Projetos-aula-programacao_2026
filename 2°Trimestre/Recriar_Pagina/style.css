@@ -1,0 +1,25 @@
+body{
+    text-align: center;
+
+}
+h1 {
+    color:darkgreen;
+    font-size: 3.5rem;
+    margin-bottom: 10px;
+}
+h2{
+    color:darkblue;
+    font-size: 1.8rem;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+p{
+    max-width: 700px;
+    font-size: 1.1rem;
+    text-align: center;
+    margin: 0 auto;
+}
+img{
+    max-width: 600px;
+    border: 2px solid black;
+}

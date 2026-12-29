@@ -1,0 +1,261 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif; /* Fonte limpa e sem serifa */
+    line-height: 1.6;
+    background-color: #d5d7db; /* Fundo cinza bem claro */
+    color: #1A1A1A;            /* Texto quase preto para máximo contraste */
+    padding: 0;
+}
+
+/* ==========================================================================
+   Cabeçalho (Header)
+   ========================================================================== */
+header {
+    background-color: #003366; /* Azul escuro - Transmite seriedade e dá ótimo contraste */
+    color: #FFFFFF;            /* Texto branco puro */
+    padding: 2.5rem 1.5rem;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+header p {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+    color: #E6F0FA; /* Azul muito claro para contraste suave na leitura */
+    text-align: center;
+}
+
+/* Navegação por lista (Menu) */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap; /* Garante que quebre linha em telas menores */
+}
+
+/* Links do Menu com identificação clara */
+nav a {
+    color: #FFFFFF;
+    background-color: #0052A3; /* Botão azul médio destacado */
+    padding: 0.7rem 1.2rem;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    border: 2px solid #FFFFFF; /* Borda branca reforça a visibilidade */
+    transition: background-color 0.3s ease; /* Transição suave */
+}
+
+/* Desafio Extra: Efeito :hover nos botões */
+nav a:hover, nav a:focus {
+    background-color: #E6F0FA;
+    color: #003366;
+    text-decoration: underline; /* Reforço visual além da cor */
+}
+
+/* ==========================================================================
+   Conteúdo Principal (Main e Seções)
+   ========================================================================== */
+main {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+}
+
+section {
+    background-color: #FFFFFF; /* Fundo branco para as seções */
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* Sombra leve para separar elementos */
+}
+
+h2 {
+    color: #003366;
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    border-bottom: 3px solid #003366; /* Linha de marcação visual */
+    padding-bottom: 0.3rem;
+}
+
+h3 {
+    color: #0052A3;
+    font-size: 1.4rem;
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+p {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    text-align: left;
+}
+
+/* Listas de recursos estilizadas */
+.lista-recursos {
+    list-style-type: square;
+    margin-left: 1.5rem;
+    margin-top: 0.5rem;
+}
+
+.lista-recursos li {
+    font-size: 1.1rem;
+    margin-bottom: 0.8rem;
+}
+
+/* Estilização das Imagens */
+.container-imagem {
+    text-align: center;
+    margin: 1.5rem 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+    border: 3px solid #003366; /* Moldura para destacar a imagem do fundo */
+}
+
+/* ==========================================================================
+   Estilização do Vídeo Responsivo e Centralizado
+   ========================================================================== */
+.container-video {
+    display: flex;
+    justify-content: center; /* Centraliza o vídeo horizontalmente */
+    align-items: center;
+    margin: 2rem 0;          /* Dá um espaçamento confortável em cima e embaixo */
+    width: 100%;
+}
+
+.container-video iframe {
+    width: 100%;             /* Faz o vídeo ocupar toda a largura disponível */
+    max-width: 560px;        /* Mantém o limite máximo original que você definiu */
+    aspect-ratio: 16 / 9;    /* Mantém a proporção padrão do YouTube sem distorcer */
+    height: auto;            /* Permite que a altura mude proporcionalmente à largura */
+    border-radius: 6px;      /* Combina com o arredondamento das imagens do seu site */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Dá um leve destaque tridimensional */
+}
+
+
+/* Estilização dos Botões de Tamanho do Texto (Dentro do Header) */
+.botoes-acessibilidade button {
+    background-color: #0052A3;
+    color: #FFFFFF;
+    border: 2px solid #FFFFFF;
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    margin: 0 0.25rem;
+    transition: background-color 0.3s ease;
+}
+
+/* REQUISITO EXTRA: Efeito :hover e :focus nos botões de texto */
+.botoes-acessibilidade button:hover, 
+.botoes-acessibilidade button:focus {
+    background-color: #E6F0FA;
+    color: #003366;
+    text-decoration: underline;
+}
+
+
+/* ==========================================================================
+   Rodapé (Footer)
+   ========================================================================== */
+footer {
+    background-color: #1A1A1A; /* Fundo quase preto */
+    color: #FFFFFF;            /* Texto branco */
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 3rem;
+    font-size: 0.95rem;
+}
+
+footer p {
+    text-align: center;
+}
+
+/* Estilização do Formulário Acessível */
+.formulario-acessivel {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    max-width: 100%;
+    margin-top: 1.5rem;
+}
+
+.campo-formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.campo-formulario label {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #1A1A1A;
+}
+
+/* Inputs respeitando o contraste do seu design */
+.campo-formulario input, 
+.campo-formulario textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 2px solid #003366; /* Borda usando seu azul escuro principal */
+    border-radius: 4px;
+    font-size: 1rem;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1A1A1A;
+    background-color: #FFFFFF;
+}
+
+/* Realce visual quando o usuário clica no input */
+.campo-formulario input:focus, 
+.campo-formulario textarea:focus {
+    outline: 3px solid #0052A3;
+    border-color: #0052A3;
+}
+
+/* Botão de Enviar Alinhado aos seus Botões de Navegação */
+.btn-enviar {
+    background-color: #0052A3;
+    color: #FFFFFF;
+    border: 2px solid #003366;
+    padding: 0.8rem 1.5rem;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    align-self: flex-start; /* Alinha o botão à esquerda */
+    transition: background-color 0.3s ease;
+}
+
+/* REQUISITO EXTRA: Efeito :hover e :focus no botão de envio */
+.btn-enviar:hover, 
+.btn-enviar:focus {
+    background-color: #003366; /* Inverte a cor para o azul escuro */
+    color: #FFFFFF;
+    text-decoration: none;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+}
+
+
+a:focus,
+button:focus,
+input:focus,
+textarea:focus,
+iframe:focus {
+    outline: 3px solid #FFBF47;
+    outline-offset: 3px;
+}
